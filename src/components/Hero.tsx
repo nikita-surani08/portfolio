@@ -471,7 +471,7 @@ export default function Hero() {
           </h1>
 
           <p className="hero-copy">
-            Software Engineer with 4+ years of experience building
+            Software Engineer with <b>4+ years</b> of experience building
             production-grade backend systems in NestJS, Node.js, and TypeScript,
             with strong frontend delivery in React.js and Next.js.
           </p>

@@ -1,7 +1,7 @@
 export const experiences = [
   {
     id: "square",
-    title: "Software Developer",
+    title: "Software Development Engineer - II",
     company: "Square Infosoft",
     location: "Surat, India",
     start: "July 2024",
@@ -37,10 +37,10 @@ export const experiences = [
   },
   {
     id: "jkl",
-    title: "Software Developer",
+    title: "Software Development Engineer - I",
     company: "JKL Infotech",
     location: "Gandhinagar, India",
-    start: "June 2022",
+    start: "May 2022",
     end: "July 2024",
     color: "#4d96ff",
     points: [
