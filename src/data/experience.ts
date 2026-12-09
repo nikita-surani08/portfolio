@@ -26,7 +26,7 @@ export const experiences = [
     // ],
     points: [
       "Managed end-to-end backend development, including system design, implementation, testing, and deployment of scalable applications.",
-      "Designed and implemented RESTful APIs supporting complex business logic including event recurrence flows and travel suggestions; reduced API response latency by 35% through query optimization and database indexing.",
+      "Designed and implemented RESTful APIs supporting complex business logic including event recurrence flows and travel suggestions; reduced API response latency by70% through query optimization and database indexing.",
       "Worked extensively with cloud platforms such as Amazon Web Services and DigitalOcean for hosting, deployment, and server management across staging and production environments.",
       "Implemented real-time features using WebSocket and Socket.IO for live updates and notifications.",
       "Developed calendar synchronization features using iCal standards and integrated with Google Calendar.",
