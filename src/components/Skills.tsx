@@ -46,6 +46,7 @@ export default function Skills() {
     return () => observer.disconnect();
   }, []);
 
+  
   return (
     <section ref={sectionRef} id="skills" className="section-shell section-surface">
       <div className="section-content">
